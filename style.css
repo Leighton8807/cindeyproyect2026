@@ -1,0 +1,125 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background:#ffffff;
+    color:#222;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px 40px;
+}
+
+.hero h1{
+    font-size:70px;
+    color:green;
+    margin:0;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+.hero .subtitle{
+    font-size:28px;
+    color:gray;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.hero .year{
+    font-size:60px;
+    color:green;
+    font-weight:800;
+    margin-top:10px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.hero .dates{
+    color:gray;
+    font-size:26px;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:40px;
+    padding:60px 10%;
+    text-align:center;
+}
+
+.card{
+    padding:20px;
+}
+
+.icon-circle{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:green;
+    margin:0 auto 20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.icon-circle svg{
+    width:60px;
+    fill:white;
+}
+
+.card h3{
+    margin:10px 0;
+    font-size:22px;
+    font-weight:700;
+}
+
+.card p{
+    font-size:18px;
+    line-height:1.4;
+}
+
+.cards{
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media(max-width:900px){
+    .cards{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:900px){
+    .cards{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:500px){
+    .cards{
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+}
+
+.card-link{
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link .card{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-link .card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
